@@ -4,8 +4,8 @@ github.com/SukramJ/go-fabric v0.23.0 h1:FmLvYkSpmXMgYGGXs+S4y8rpg6xMZhQr1xj2BkEy
 github.com/SukramJ/go-fabric v0.23.0/go.mod h1:sonXJfocMorsghjOG4Gn4nQ9G+YdCqF6Q11UTGEG9JA=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/duncanite/go-dyson v0.0.0-20261126035101-a9df4771096f h1:u0DqFOB84b/Gdn6JMJ+bEZwLkh7Am5ept6o3H1ZRaB8=
-github.com/duncanite/go-dyson v0.0.0-20261126035101-a9df4771096f/go.mod h1:vV63voqQFtFdB/akkRZVlLZgYPrYRgMFC39BJbX+tA0=
+github.com/duncanite/go-dyson v0.0.0-20261129042119-e2c781e7ef80 h1:DqW1b0OUvX51R7qqzPs7nwynhsXwUwxNOSs4Xt+XsIQ=
+github.com/duncanite/go-dyson v0.0.0-20261129042119-e2c781e7ef80/go.mod h1:XAa0NdOJizn2mub/63MKpsZpOiOQi2IRLUY8glHq9Uw=
 github.com/duncanite/go-lutron v0.0.0-20261118045756-df5dc3512ca1 h1:5pIfbBxsl04Ma7NbuXYFzB6zLarHZbZkhE0g7fATMww=
 github.com/duncanite/go-lutron v0.0.0-20261118045756-df5dc3512ca1/go.mod h1:U+i9z+iT0Eo9QdGupIdGdr7IeXsCOlsZBLypJ/JIzW4=
 github.com/duncanite/go-matter v0.0.0-20261123072004-ee42190861da h1:SgFrH3ujkqYh9lVT4clnqiuL1cFWNkV7Peh4hS4oYB0=
@@ -14,8 +14,8 @@ github.com/duncanite/go-wemo v0.2.1-0.20261122100510-d4af43bc3adb h1:nFlO8y+pyzO
 github.com/duncanite/go-wemo v0.2.1-0.20261122100510-d4af43bc3adb/go.mod h1:r6N9mGbrvYW4ymgsrotgvRW8g+SD8rQ0/lLzqIrWAm0=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
-github.com/eclipse/paho.mqtt.golang v1.5.1 h1:/VSOv3oDLlpqR2Epjn1Q7b2bSTplJIeV2ISgCl2W7nE=
-github.com/eclipse/paho.mqtt.golang v1.5.1/go.mod h1:1/yJCneuyOoCOzKSsOTUc0AJfpsItBGWvYpBLimhArU=
+github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
+github.com/eclipse/paho.mqtt.golang v1.5.2/go.mod h1:rDbBdvBJ0K2cDnnazZcu0/cu7y3bFiICNVUOUWHnOOg=
 github.com/forkcloser/blake3 v1.1.0 h1:E0tWTfoLiGurJrwvBcrrkiy1iAE80SX4WHx0BSyUOR8=
 github.com/forkcloser/blake3 v1.1.0/go.mod h1:BLJuiWNe+8WVt0HUpv4WA/Dc/QXXg9WvENESubhOuGQ=
 github.com/forkcloser/go-mdns v0.0.0-20261127084458-51c914647b2a h1:HGRafCBzaiNdbaAdahnQVfQoYHnL67X17fDy1QutNzE=
