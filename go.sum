@@ -8,8 +8,8 @@ github.com/duncanite/go-lutron v0.0.0-20261202004144-82d37a40a369 h1:cfLXEAlbcq3
 github.com/duncanite/go-lutron v0.0.0-20261202004144-82d37a40a369/go.mod h1:OxQIMfOdKjxaUqDGUanHbQSQiyclaBN1NA83t7Dj9ak=
 github.com/duncanite/go-matter v0.0.0-20261201165444-8ce576ff7d01 h1:NFeQBL+dYOTi+zb0eoQhCUkT/rjJ0v8YYdsmmmKmWWU=
 github.com/duncanite/go-matter v0.0.0-20261201165444-8ce576ff7d01/go.mod h1:1usDk22FAGNWfdGxtdL0ZZGbAJ/pknHyQkBkHr5Ve8o=
-github.com/duncanite/go-wemo v0.2.1-0.20261202035919-807aa1e36b76 h1:TRiM/grE9ocBLUj2lv4bY4hXWla6Mh/KyKLf4NE9Ves=
-github.com/duncanite/go-wemo v0.2.1-0.20261202035919-807aa1e36b76/go.mod h1:mjLxjxeBCKg57gvAWUrdV9xV8JWja8Mo1+Keo6rMRIY=
+github.com/duncanite/go-wemo v0.2.1-0.20261202164616-8c242e40dad9 h1:y6/7nQR9PzneQhTlQJi1xPHj6luhIpOzeba968Feme0=
+github.com/duncanite/go-wemo v0.2.1-0.20261202164616-8c242e40dad9/go.mod h1:mjLxjxeBCKg57gvAWUrdV9xV8JWja8Mo1+Keo6rMRIY=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
