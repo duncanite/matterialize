@@ -74,6 +74,11 @@ what was there, and a daemon that is running reads it the next time it asks: not
 restarted. Where and how the store is kept is the daemon's alone; nothing else writes
 there.
 
+**Run it as the daemon's user.** What is kept is a file only its owner reads: kept by
+another user, the daemon cannot read it: the plugin it is for serves nothing by it, and
+says in the log that it could not be read. In a container that is the user the daemon
+runs as, given to the command that runs it (`docker exec --user`).
+
 ## What it does
 
 - **One bridge, one setup code.** A controller that pairs with it sees every device
