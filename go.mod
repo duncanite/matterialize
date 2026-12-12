@@ -8,7 +8,7 @@ require (
 	github.com/duncanite/go-matter v0.0.0-20261207031512-29bcf694c476
 	github.com/duncanite/go-wemo v0.2.1-0.20261206162118-17b60b0d6032
 	github.com/forkcloser/go-mdns v0.0.0-20261206181556-a4f20b954f57
-	github.com/forkcloser/go-upnp v0.0.0-20261206052058-dadf6e941274
+	github.com/forkcloser/go-upnp v0.0.0-20261206183945-28e17177ca0f
 	github.com/mycophonic/primordium v0.15.1
 	go.yaml.in/yaml/v4 v4.0.0
 )
