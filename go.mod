@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261213023918-86a0cdec7fcb
 	github.com/duncanite/go-lutron v0.0.0-20261213011343-881b70c98533
-	github.com/duncanite/go-matter v0.0.0-20261212071952-0b1b64751b10
+	github.com/duncanite/go-matter v0.0.0-20261212190312-4fe130719c7b
 	github.com/duncanite/go-wemo v0.2.1-0.20261212125407-d8f62f669197
 	github.com/forkcloser/go-mdns v0.0.0-20261212192135-3156080acfc2
 	github.com/forkcloser/go-upnp v0.0.0-20261212095446-eeff693c1087
@@ -36,5 +36,5 @@ require (
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
 	modernc.org/sqlite v1.63.0 // indirect
-	thingfabric.dev/go-fabric v0.33.0 // indirect
+	thingfabric.dev/go-fabric v0.36.1 // indirect
 )
