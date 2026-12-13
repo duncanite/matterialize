@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261213023918-86a0cdec7fcb
-	github.com/duncanite/go-lutron v0.0.0-20261212105315-15f96298423d
+	github.com/duncanite/go-lutron v0.0.0-20261213011343-881b70c98533
 	github.com/duncanite/go-matter v0.0.0-20261212071952-0b1b64751b10
 	github.com/duncanite/go-wemo v0.2.1-0.20261212125407-d8f62f669197
 	github.com/forkcloser/go-mdns v0.0.0-20261212192135-3156080acfc2
