@@ -16,8 +16,8 @@ github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm
 github.com/eclipse/paho.mqtt.golang v1.5.2/go.mod h1:rDbBdvBJ0K2cDnnazZcu0/cu7y3bFiICNVUOUWHnOOg=
 github.com/forkcloser/blake3 v1.1.0 h1:E0tWTfoLiGurJrwvBcrrkiy1iAE80SX4WHx0BSyUOR8=
 github.com/forkcloser/blake3 v1.1.0/go.mod h1:BLJuiWNe+8WVt0HUpv4WA/Dc/QXXg9WvENESubhOuGQ=
-github.com/forkcloser/go-mdns v0.0.0-20261213080850-3772fa6b7c75 h1:kcZEh3m1sg5cbzD2yqWToSQt/UTFu3lYT/DJPjEKp5Q=
-github.com/forkcloser/go-mdns v0.0.0-20261213080850-3772fa6b7c75/go.mod h1:DmPHpDLVJ2Xq4adBssbtZL2NonmWgcQUC3bHG8qNSMM=
+github.com/forkcloser/go-mdns v0.0.0-20261214043228-c14be75f3ff6 h1:PLvnEGBzHRMYg7GGnlJ7Z6RPImfIXIeYediKQNjFoME=
+github.com/forkcloser/go-mdns v0.0.0-20261214043228-c14be75f3ff6/go.mod h1:DmPHpDLVJ2Xq4adBssbtZL2NonmWgcQUC3bHG8qNSMM=
 github.com/forkcloser/go-upnp v0.0.0-20261213053410-f4c6d96d02a0 h1:O9sxS7NkOVVbU/b/sZlcT9RK8aDi49pNWWS3nc5ut5s=
 github.com/forkcloser/go-upnp v0.0.0-20261213053410-f4c6d96d02a0/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
 github.com/forkcloser/xos v0.1.2 h1:7TTH/bJ8hRIBIJPZp5WgIY//bgJFlyd+dpsgSEjnwOM=
