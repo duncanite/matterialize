@@ -6,8 +6,8 @@ github.com/duncanite/go-dyson v0.0.0-20261217015454-172d9993cb83 h1:6+x+VEw3Lsly
 github.com/duncanite/go-dyson v0.0.0-20261217015454-172d9993cb83/go.mod h1:pYp53/nr/YnB5Ak2n4yeo28u1n8VWwOR5r+swYmwzTQ=
 github.com/duncanite/go-lutron v0.0.0-20261216152827-54b1d681c969 h1:gCYk0k5j0aj9oGYMxsG/VyxeUAbDLTOTgQnBmVqfHSo=
 github.com/duncanite/go-lutron v0.0.0-20261216152827-54b1d681c969/go.mod h1:XrQGPJQqVARdtk+pNfyf8F+mBnZQw3U3smiVXjXVLuU=
-github.com/duncanite/go-matter v0.0.0-20261215182510-2e20f42d8bd5 h1:ZlFF3p0g4hENZ5GAogjSR3AV6HjfjbcnbZtiMixD+2s=
-github.com/duncanite/go-matter v0.0.0-20261215182510-2e20f42d8bd5/go.mod h1:XFRd69czQ67mN9wrsoHTNIp0AzHFhctDEyOY2De3Jk4=
+github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a h1:r2lK8vSYjJb65St/f18Jpfp8HZ6HsE/iV+FOnKvhBtc=
+github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a/go.mod h1:XFRd69czQ67mN9wrsoHTNIp0AzHFhctDEyOY2De3Jk4=
 github.com/duncanite/go-wemo v0.2.1-0.20261216152903-d7b816668350 h1:CBEgKGZzcexZdQiNMrc9yukHeVUVjHgs7Bh3tG30bLU=
 github.com/duncanite/go-wemo v0.2.1-0.20261216152903-d7b816668350/go.mod h1:moBn9OYtFM1S1P7rH+38aStZQt/9hoY0jXo+0tOIU4Y=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
