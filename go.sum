@@ -8,8 +8,8 @@ github.com/duncanite/go-lutron v0.0.0-20261218052804-9db01cf82554 h1:YRl6LkPBavF
 github.com/duncanite/go-lutron v0.0.0-20261218052804-9db01cf82554/go.mod h1:Xkz/5pt07kbsaDW4WMDtNreWRrJDOQCQpviXGW3HXUA=
 github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a h1:r2lK8vSYjJb65St/f18Jpfp8HZ6HsE/iV+FOnKvhBtc=
 github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a/go.mod h1:XFRd69czQ67mN9wrsoHTNIp0AzHFhctDEyOY2De3Jk4=
-github.com/duncanite/go-wemo v0.2.1-0.20261217192808-a4279b377f3b h1:R5fbnLqPXq9ELLvRRgLYSafUz/eROXRIGoKeYBCjodw=
-github.com/duncanite/go-wemo v0.2.1-0.20261217192808-a4279b377f3b/go.mod h1:6V+FPOAvR+Y0L9ANke0dfvAZ9pZvvYZ0xt9kv+hFoww=
+github.com/duncanite/go-wemo v0.2.1-0.20261218231607-98f3c197da69 h1:5p6WEOxJl+Zhl4Cnc6RQzdxPIe9KTWEyza/nhHZ2ZKg=
+github.com/duncanite/go-wemo v0.2.1-0.20261218231607-98f3c197da69/go.mod h1:OxgtboDdQodGiwNB+Brly0207c34xk9RlU3kaLADtjI=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
@@ -18,8 +18,8 @@ github.com/forkcloser/blake3 v1.1.0 h1:E0tWTfoLiGurJrwvBcrrkiy1iAE80SX4WHx0BSyUO
 github.com/forkcloser/blake3 v1.1.0/go.mod h1:BLJuiWNe+8WVt0HUpv4WA/Dc/QXXg9WvENESubhOuGQ=
 github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764 h1:bh5EH6imCikMi4EsQrRZW9cJlQeqsoaxsn/MkY6sR2w=
 github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764/go.mod h1:DmPHpDLVJ2Xq4adBssbtZL2NonmWgcQUC3bHG8qNSMM=
-github.com/forkcloser/go-upnp v0.0.0-20261217083939-a1fa2a2187cb h1:V1Wb9aTCRZ5v/yWbWpVZoGutmpzcXJ/nKY2EvlPttcc=
-github.com/forkcloser/go-upnp v0.0.0-20261217083939-a1fa2a2187cb/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
+github.com/forkcloser/go-upnp v0.0.0-20261218053451-9dad289af5bd h1:6/MpPvPBScHq/Adcr7Mj3kclazbkutfvEkTHkBLHHOw=
+github.com/forkcloser/go-upnp v0.0.0-20261218053451-9dad289af5bd/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
 github.com/forkcloser/xos v0.1.2 h1:7TTH/bJ8hRIBIJPZp5WgIY//bgJFlyd+dpsgSEjnwOM=
 github.com/forkcloser/xos v0.1.2/go.mod h1:BxyGnZr+xW0m+0ph1xQ0qwHYs30hiXeUP7foOlKvxP0=
 github.com/getsentry/sentry-go v0.50.0 h1:gkO59rn/i0RCAXUUTflC5QVbTQGPXbaFabs2olVzc9g=
