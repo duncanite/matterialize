@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261218052252-2028597125d0
 	github.com/duncanite/go-lutron v0.0.0-20261218052804-9db01cf82554
-	github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a
+	github.com/duncanite/go-matter v0.0.0-20261218161528-5bac1cf0c13b
 	github.com/duncanite/go-wemo v0.2.1-0.20261218231607-98f3c197da69
 	github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764
 	github.com/forkcloser/go-upnp v0.0.0-20261218053451-9dad289af5bd
@@ -24,8 +24,8 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4 // indirect
 	github.com/lmittmann/tint v1.2.1 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/miekg/dns v1.1.73 // indirect
-	github.com/ncruces/go-strftime v1.1.0 // indirect
+	github.com/miekg/dns v1.1.74 // indirect
+	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
@@ -35,6 +35,6 @@ require (
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
-	modernc.org/sqlite v1.63.0 // indirect
-	thingfabric.dev/go-fabric v0.37.0 // indirect
+	modernc.org/sqlite v1.64.0 // indirect
+	thingfabric.dev/go-fabric v0.40.0 // indirect
 )
