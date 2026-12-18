@@ -3,7 +3,7 @@ module github.com/duncanite/matterialize
 go 1.27.4
 
 require (
-	github.com/duncanite/go-dyson v0.0.0-20261217075421-701735b86a07
+	github.com/duncanite/go-dyson v0.0.0-20261218052252-2028597125d0
 	github.com/duncanite/go-lutron v0.0.0-20261218052804-9db01cf82554
 	github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a
 	github.com/duncanite/go-wemo v0.2.1-0.20261217192808-a4279b377f3b
