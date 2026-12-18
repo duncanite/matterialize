@@ -6,7 +6,7 @@ require (
 	github.com/duncanite/go-dyson v0.0.0-20261217075421-701735b86a07
 	github.com/duncanite/go-lutron v0.0.0-20261217171920-90f8b2de17c3
 	github.com/duncanite/go-matter v0.0.0-20261217063930-f156ca6bba0a
-	github.com/duncanite/go-wemo v0.2.1-0.20261216152903-d7b816668350
+	github.com/duncanite/go-wemo v0.2.1-0.20261217192808-a4279b377f3b
 	github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764
 	github.com/forkcloser/go-upnp v0.0.0-20261217083939-a1fa2a2187cb
 	github.com/mycophonic/primordium v0.15.1
