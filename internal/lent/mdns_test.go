@@ -10,8 +10,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/forkcloser/go-mdns"
-	"github.com/forkcloser/go-mdns/mdnstest"
+	"go.farcloser.world/mdns"
+	"go.farcloser.world/mdns/mdnstest"
 
 	"github.com/duncanite/go-matter/bridge"
 

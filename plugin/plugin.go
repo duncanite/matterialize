@@ -17,8 +17,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/forkcloser/go-mdns"
 	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/mdns"
 
 	"github.com/duncanite/go-matter"
 )

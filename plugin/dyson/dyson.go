@@ -56,7 +56,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/forkcloser/go-mdns"
+	"go.farcloser.world/mdns"
 
 	"github.com/duncanite/go-dyson/dyson"
 	"github.com/duncanite/go-matter"
