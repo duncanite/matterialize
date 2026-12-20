@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/forkcloser/go-mdns"
-	"github.com/forkcloser/go-mdns/mdnstest"
+	"go.farcloser.world/mdns"
+	"go.farcloser.world/mdns/mdnstest"
 
 	godyson "github.com/duncanite/go-dyson/dyson"
 	"github.com/duncanite/go-dyson/dyson/dysontest"
