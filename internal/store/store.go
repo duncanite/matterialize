@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"regexp"
 
-	"github.com/mycophonic/primordium/filesystem"
+	"go.farcloser.world/filesystem"
 
 	"github.com/duncanite/matterialize/plugin"
 )
