@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261219215926-0fabd6ed609f
 	github.com/duncanite/go-lutron v0.0.0-20261219172855-f09e6c37f871
-	github.com/duncanite/go-matter v0.0.0-20261219210735-c697db70463f
+	github.com/duncanite/go-matter v0.0.0-20261220203804-15a42dc4b658
 	github.com/duncanite/go-wemo v0.2.1-0.20261218231607-98f3c197da69
 	github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9
 	github.com/mycophonic/primordium v0.15.1
@@ -27,6 +27,8 @@ require (
 	github.com/miekg/dns v1.1.74 // indirect
 	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
+	go.farcloser.world/filesystem v0.0.0-20261219205646-f9554e278a01 // indirect
+	go.farcloser.world/xos v1.0.0-rc.1.0.20261219211101-e1e11aa9e593 // indirect
 	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
