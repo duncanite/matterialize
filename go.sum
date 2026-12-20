@@ -16,8 +16,6 @@ github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm
 github.com/eclipse/paho.mqtt.golang v1.5.2/go.mod h1:rDbBdvBJ0K2cDnnazZcu0/cu7y3bFiICNVUOUWHnOOg=
 github.com/forkcloser/blake3 v1.1.0 h1:E0tWTfoLiGurJrwvBcrrkiy1iAE80SX4WHx0BSyUOR8=
 github.com/forkcloser/blake3 v1.1.0/go.mod h1:BLJuiWNe+8WVt0HUpv4WA/Dc/QXXg9WvENESubhOuGQ=
-github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764 h1:bh5EH6imCikMi4EsQrRZW9cJlQeqsoaxsn/MkY6sR2w=
-github.com/forkcloser/go-mdns v0.0.0-20261217071422-7b030ff63764/go.mod h1:DmPHpDLVJ2Xq4adBssbtZL2NonmWgcQUC3bHG8qNSMM=
 github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9 h1:tNX5sGfoJ8/skLYr6fIgt3CmCd8+kBYGtF28eK1HSeI=
 github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
 github.com/forkcloser/xos v0.1.2 h1:7TTH/bJ8hRIBIJPZp5WgIY//bgJFlyd+dpsgSEjnwOM=
@@ -56,6 +54,8 @@ github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
+go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c h1:BTxSNrkXyqVcURkAHBqa2MLTiRDFpKstDF7zDuwD8e0=
+go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c/go.mod h1:pMlv6fSbusUWKoHIdSYmFJ2W4djzO8+ch6jCvVfgG1Q=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v4 v4.0.0 h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=
