@@ -86,7 +86,9 @@ golangci:
               - github.com/duncanite/go-lutron
               - github.com/duncanite/go-matter
               - github.com/duncanite/go-wemo
+              - go.farcloser.world/filesystem
               - go.farcloser.world/mdns
+              - go.farcloser.world/xhttp
               - github.com/forkcloser/go-upnp
               - github.com/mycophonic/primordium
               - go.yaml.in/yaml/v4

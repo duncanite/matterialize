@@ -33,6 +33,7 @@ import (
 	"time"
 
 	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/xhttp"
 
 	"github.com/duncanite/go-matter"
 	"github.com/duncanite/go-wemo/wemo"
@@ -112,7 +113,10 @@ func New(given plugin.Settings) (plugin.Plugin, error) {
 		retry: retry,
 		port:  read.Port,
 		client: &http.Client{
-			Timeout: again,
+			// A plug speaks HTTP and no HTTPS, which the process's own
+			// transport refuses: this one is the plugs' alone.
+			Transport: xhttp.NewTransport(xhttp.Config{Cleartext: true}),
+			Timeout:   again,
 			// A client that follows redirects sends a request wherever a
 			// plug points.
 			CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse },
