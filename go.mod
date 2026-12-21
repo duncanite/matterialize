@@ -8,10 +8,10 @@ require (
 	github.com/duncanite/go-matter v0.0.0-20261221070203-1f934914cc88
 	github.com/duncanite/go-wemo v0.2.1-0.20261220203755-69558dd26f49
 	github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9
-	github.com/mycophonic/primordium v0.15.2-0.20261221065714-76ed340387d1
-	go.farcloser.world/filesystem v0.0.0-20261220233710-6ae5b8e6dd73
+	github.com/mycophonic/primordium v0.15.2-0.20261221075048-5003922cc334
+	go.farcloser.world/filesystem v0.0.0-20261221025635-c320308c7e17
 	go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c
-	go.farcloser.world/xhttp v0.0.0-20261220224327-a73a20089c1a
+	go.farcloser.world/xhttp v0.0.0-20261221060525-3d2f213b33b1
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
@@ -28,7 +28,7 @@ require (
 	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	go.farcloser.world/blake3/v2 v2.0.0-rc.5.0.20261218050432-7e590c781d39 // indirect
-	go.farcloser.world/integrity v0.0.0-20261218052437-77548118c36f // indirect
+	go.farcloser.world/integrity v0.0.0-20261221013456-0a39156ab8e9 // indirect
 	go.farcloser.world/xos v1.0.0-rc.1.0.20261219211101-e1e11aa9e593 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
