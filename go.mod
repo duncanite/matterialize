@@ -8,8 +8,8 @@ require (
 	github.com/duncanite/go-matter v0.0.0-20261220211425-c528f4977c3f
 	github.com/duncanite/go-wemo v0.2.1-0.20261220203755-69558dd26f49
 	github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9
-	github.com/mycophonic/primordium v0.15.2-0.20261220210105-3bf125c74927
-	go.farcloser.world/filesystem v0.0.0-20261220203248-2ace80c5b8cd
+	github.com/mycophonic/primordium v0.15.2-0.20261221000205-b3d3a187903b
+	go.farcloser.world/filesystem v0.0.0-20261220230953-7265736af836
 	go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c
 	go.farcloser.world/xhttp v0.0.0-20261220000427-34da558d8f3a
 	go.yaml.in/yaml/v4 v4.0.0
