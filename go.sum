@@ -36,8 +36,8 @@ github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsRe
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
 github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
-github.com/mycophonic/primordium v0.15.2-0.20261220210105-3bf125c74927 h1:msUBnSQv8Z+W5BYUeCtBxQ3bv+QpF8FWGwiShib0Q0s=
-github.com/mycophonic/primordium v0.15.2-0.20261220210105-3bf125c74927/go.mod h1:V1N91CA0o8nJLilT/mYRi4l9jxy6CXURYJMkS5xicXs=
+github.com/mycophonic/primordium v0.15.2-0.20261221000205-b3d3a187903b h1:LjSwwZ9w0P3J65Ev1/LbmKmZN4fpOjtJMaSHRhgKMgI=
+github.com/mycophonic/primordium v0.15.2-0.20261221000205-b3d3a187903b/go.mod h1:QXi/8JWQ3/uDF0Wbwvw+MqZ4GW7Q9SMtegNCSntVGZA=
 github.com/ncruces/go-strftime v1.2.0 h1:YoXY6lZj7fKOGvyMS1pMFKFURdu6wXvnx5LYjyqTScQ=
 github.com/ncruces/go-strftime v1.2.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/pingcap/errors v0.11.4 h1:lFuQV/oaUMGcD2tqt+01ROSmJs75VG1ToEOkZIZ4nE4=
@@ -52,8 +52,8 @@ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
 go.farcloser.world/blake3/v2 v2.0.0-rc.5.0.20261218050432-7e590c781d39 h1:1dCV92XwepFsoo8T5e3/E1QAQS/fSTtuccQ4Iyv1UaM=
 go.farcloser.world/blake3/v2 v2.0.0-rc.5.0.20261218050432-7e590c781d39/go.mod h1:2vtrGI/Dns7OKvS817kn7ZEwUbHVpnTE0zDNGRyZtKU=
-go.farcloser.world/filesystem v0.0.0-20261220203248-2ace80c5b8cd h1:+gh4eTgpGpYWDhfwq49WJvBoCIZy6bc+whDJ8ZkOrt8=
-go.farcloser.world/filesystem v0.0.0-20261220203248-2ace80c5b8cd/go.mod h1:Vp0aB3SmkdVXyOQlYTw4wL7lPsYlUdpjm3peXaYUPD8=
+go.farcloser.world/filesystem v0.0.0-20261220230953-7265736af836 h1:AE1f0FHAGAOgmqDYK7R0gj5CWdz8grMKRyl7ZV0+wHU=
+go.farcloser.world/filesystem v0.0.0-20261220230953-7265736af836/go.mod h1:Vp0aB3SmkdVXyOQlYTw4wL7lPsYlUdpjm3peXaYUPD8=
 go.farcloser.world/integrity v0.0.0-20261218052437-77548118c36f h1:0uock3D2DeiA7MjuDyWHPik0cIXs7hdU1SazHG2+pFI=
 go.farcloser.world/integrity v0.0.0-20261218052437-77548118c36f/go.mod h1:D/k8i0mho6Ymdl71B7diLfzHU/bmlbSYlD/h/mlmxd0=
 go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c h1:BTxSNrkXyqVcURkAHBqa2MLTiRDFpKstDF7zDuwD8e0=
