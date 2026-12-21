@@ -4,8 +4,8 @@ github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/duncanite/go-dyson v0.0.0-20261223134615-ef799aa0a19b h1:51u2c7tSY/aFXkNiy9VHYV4tMrD0Lo+B4X1ixa+5Dd0=
 github.com/duncanite/go-dyson v0.0.0-20261223134615-ef799aa0a19b/go.mod h1:M//8krGxXAGrMFj+Ak6KdIGDHe45nLqYBwkh521zObo=
-github.com/duncanite/go-lutron v0.0.0-20261220044158-be69212c4d5c h1:gArx4NGYd7YYqSQcWsUk0u5U12r8fYwCdmVTNLbTM+s=
-github.com/duncanite/go-lutron v0.0.0-20261220044158-be69212c4d5c/go.mod h1:nwy3x3XqxLR2dAV70pEYulMnhdNFzYRCSlf71ByNC9A=
+github.com/duncanite/go-lutron v0.0.0-20261221063715-6dd499c014db h1:DnXUm37Y5ZnXo/soe3U0f65pp2apOwcQe+eK4JDNBkg=
+github.com/duncanite/go-lutron v0.0.0-20261221063715-6dd499c014db/go.mod h1:5lLd8GEPJx/RrWdf4fb+6Uo6ooaVBEd+CZ8q8T1iMTk=
 github.com/duncanite/go-matter v0.0.0-20261222205957-d62c6be73433 h1:aEwUisbe2TsKrTlsitGLu2H0MCO4ohOoTfy3b2MO0jQ=
 github.com/duncanite/go-matter v0.0.0-20261222205957-d62c6be73433/go.mod h1:/ps+4yiERtVMwhxwkySHkYxV4kbfneG0ZC4s2Hzqdks=
 github.com/duncanite/go-wemo v0.2.1-0.20261223052542-db38f0c463be h1:dR8YvgoyVBx4SGyE7k3OKfny/nGBsVgk76oPXA0XaXc=

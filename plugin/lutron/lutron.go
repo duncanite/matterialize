@@ -179,12 +179,12 @@ func (s *served) identity(ctx context.Context) (*leap.Credentials, error) {
 		under = leap.CasetaApp()
 	}
 
-	config, err := leap.TLSConfig(under)
+	dialer, err := leap.Dialer(under)
 	if err != nil {
 		return nil, fmt.Errorf("the identity to pair under: %w", err)
 	}
 
-	conn, err := leap.DialTLS(ctx, s.pairing, config)
+	conn, err := leap.DialTLS(ctx, s.pairing, dialer)
 	if err != nil {
 		return nil, fmt.Errorf("pairing with the Caséta bridge: %w", err)
 	}
