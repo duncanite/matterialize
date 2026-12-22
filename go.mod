@@ -7,7 +7,7 @@ require (
 	github.com/duncanite/go-lutron v0.0.0-20261220044158-be69212c4d5c
 	github.com/duncanite/go-matter v0.0.0-20261221070203-1f934914cc88
 	github.com/duncanite/go-wemo v0.2.1-0.20261220203755-69558dd26f49
-	github.com/forkcloser/go-upnp v0.0.0-20261219212231-d2e059d8c2e9
+	github.com/forkcloser/go-upnp v0.0.0-20261221024812-8be417a7c6cd
 	github.com/mycophonic/primordium v0.15.2-0.20261221075048-5003922cc334
 	go.farcloser.world/filesystem v0.0.0-20261221025635-c320308c7e17
 	go.farcloser.world/mdns v0.0.0-20261219205612-c6ac7a8cc43c
