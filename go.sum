@@ -14,8 +14,8 @@ github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
 github.com/eclipse/paho.mqtt.golang v1.5.2/go.mod h1:rDbBdvBJ0K2cDnnazZcu0/cu7y3bFiICNVUOUWHnOOg=
-github.com/forkcloser/go-upnp v0.0.0-20261221024812-8be417a7c6cd h1:/xWmOMwdGx1hYsjgL9bht6YEhmw5+CygQBRe4427c5I=
-github.com/forkcloser/go-upnp v0.0.0-20261221024812-8be417a7c6cd/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
+github.com/forkcloser/go-upnp v0.0.0-20261223065205-6adbf051a53e h1:B2OG/NaeUoqFCdJ/LeVYICKa5gQapgEjVQiL8dnd5OM=
+github.com/forkcloser/go-upnp v0.0.0-20261223065205-6adbf051a53e/go.mod h1:lrFgLCFj+26Bwei3QKng6xBVK8LpRFXvgf1+ODS9HpY=
 github.com/getsentry/sentry-go v0.50.1 h1:PuPfiBttq/clfGESY13odCzIcXRMOcy3+VIdpxCoulg=
 github.com/getsentry/sentry-go v0.50.1/go.mod h1:2v8sse8z+We+lVdchGIL0TG/4q/nwsud0EWpvikO5LA=
 github.com/go-errors/errors v1.4.2 h1:J6MZopCL4uSllY1OfXM374weqZFFItUbrImctkmUxIA=
