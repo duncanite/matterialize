@@ -56,8 +56,8 @@ go.farcloser.world/filesystem v0.0.0-20261223191714-b0f38988f861 h1:MAPrhkPzniKL
 go.farcloser.world/filesystem v0.0.0-20261223191714-b0f38988f861/go.mod h1:15rVO8DumlyxFZ/Ui+QPokvfZYmRcFiI+zNyX6pvWwU=
 go.farcloser.world/integrity v0.0.0-20261221013456-0a39156ab8e9 h1:K9XoT9YQyCVlVmuUIn5QHKE+XQWyfqSBDwj32De7UuA=
 go.farcloser.world/integrity v0.0.0-20261221013456-0a39156ab8e9/go.mod h1:uI0z0XgMsTEl9lbUcPwwaLPPWNFXcwIdEkFvgYM9gZc=
-go.farcloser.world/mdns v0.0.0-20261223170002-ece2bfa15d14 h1:FIvWsoldk82KNv8XIjzKGb35hf1RloIIYQhxWcsu6pc=
-go.farcloser.world/mdns v0.0.0-20261223170002-ece2bfa15d14/go.mod h1:pMlv6fSbusUWKoHIdSYmFJ2W4djzO8+ch6jCvVfgG1Q=
+go.farcloser.world/mdns v0.0.0-20261223202003-428584a7138d h1:qFCcPllp14Gu1fRmm+Qb4ACVMfuqKUYIYKSBzuSdOcc=
+go.farcloser.world/mdns v0.0.0-20261223202003-428584a7138d/go.mod h1:GVK2Ld3MBO+WJQb43UySB3lmqqVqm5C00Pfn2UnfX9A=
 go.farcloser.world/xhttp v0.1.0 h1:qEFRFbk/RVsUBxi0oXsLgl8DazWQH0wdnuF8LWjQdRE=
 go.farcloser.world/xhttp v0.1.0/go.mod h1:b0IIgQsL8bq0nyHIsTdBggt1Zfie4cf700XwB2/lcDk=
 go.farcloser.world/xos v1.0.0-rc.2 h1:T7Aa15RDY/Xvq/EtShlsNXtr/8AuDCV4WvRSBJVvyMM=
