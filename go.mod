@@ -3,12 +3,12 @@ module github.com/duncanite/matterialize
 go 1.27.4
 
 require (
-	github.com/duncanite/go-dyson v0.0.0-20261223134615-ef799aa0a19b
+	github.com/duncanite/go-dyson v0.0.0-20261224042153-169394b72c45
 	github.com/duncanite/go-lutron v0.0.0-20261223124335-9e816405e335
 	github.com/duncanite/go-matter v0.0.0-20261223181135-9f483761efff
 	github.com/duncanite/go-wemo v0.2.1-0.20261223213720-8b2b247eed89
 	github.com/forkcloser/go-upnp v0.0.0-20261223065205-6adbf051a53e
-	github.com/mycophonic/primordium v0.15.2-0.20261223111944-2bba1b554386
+	github.com/mycophonic/primordium v0.15.2-0.20261223221659-f3142df7d889
 	go.farcloser.world/filesystem v0.0.0-20261223191714-b0f38988f861
 	go.farcloser.world/mdns v0.0.0-20261223202003-428584a7138d
 	go.farcloser.world/xhttp v0.1.0
@@ -27,8 +27,8 @@ require (
 	github.com/miekg/dns v1.1.74 // indirect
 	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	go.farcloser.world/blake3/v2 v2.0.0-rc.5.0.20261218050432-7e590c781d39 // indirect
-	go.farcloser.world/integrity v0.0.0-20261221013456-0a39156ab8e9 // indirect
+	go.farcloser.world/blake3/v2 v2.0.0-rc.6 // indirect
+	go.farcloser.world/integrity v0.0.0-20261223204445-39b8f0db8fb6 // indirect
 	go.farcloser.world/xos v1.0.0-rc.2 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
