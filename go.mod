@@ -3,11 +3,11 @@ module github.com/duncanite/matterialize
 go 1.27.4
 
 require (
-	github.com/duncanite/go-dyson v0.0.0-20261224074112-a0c4d5398bf2
+	github.com/duncanite/go-dyson v0.0.0-20261224190453-3185db1992fd
 	github.com/duncanite/go-lutron v0.0.0-20261224174110-f5efa78ff656
 	github.com/duncanite/go-matter v0.0.0-20261224101157-ae1cab367649
 	github.com/duncanite/go-wemo v0.2.1-0.20261224163449-0b3cc9fee1cd
-	github.com/mycophonic/primordium v0.15.2-0.20261224094041-7929ae7a011f
+	github.com/mycophonic/primordium v0.15.2-0.20261224172455-c463a42a1551
 	go.farcloser.world/filesystem v0.1.0
 	go.farcloser.world/mdns v0.0.0-20261224030917-cfc06ca6bb3d
 	go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc
