@@ -34,8 +34,8 @@ github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsRe
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
 github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
-github.com/mycophonic/primordium v0.15.2-0.20261224094041-7929ae7a011f h1:HRMpqNq3PNd+FtT4IQkSycEk01xqJqIAhJ4yjz4d3qk=
-github.com/mycophonic/primordium v0.15.2-0.20261224094041-7929ae7a011f/go.mod h1:lfleK3x+qkY7dEfFkVoEMX05FOzuB8zcYPcj82GQkcs=
+github.com/mycophonic/primordium v0.15.2-0.20261224172455-c463a42a1551 h1:d8yFrCOUGCUYExPoqtd/pWmkaYX2FBddwwyILCMPVaA=
+github.com/mycophonic/primordium v0.15.2-0.20261224172455-c463a42a1551/go.mod h1:I6YEyy3YRm+w8/F8iHn/sumF25vnd8De3Pu3ngNuOvE=
 github.com/ncruces/go-strftime v1.2.0 h1:YoXY6lZj7fKOGvyMS1pMFKFURdu6wXvnx5LYjyqTScQ=
 github.com/ncruces/go-strftime v1.2.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/pingcap/errors v0.11.4 h1:lFuQV/oaUMGcD2tqt+01ROSmJs75VG1ToEOkZIZ4nE4=
