@@ -13,7 +13,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp"
 
 	"github.com/duncanite/go-matter"
 	"github.com/duncanite/go-matter/bridge"

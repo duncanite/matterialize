@@ -88,8 +88,8 @@ golangci:
               - github.com/duncanite/go-wemo
               - go.farcloser.world/filesystem
               - go.farcloser.world/mdns
+              - go.farcloser.world/upnp
               - go.farcloser.world/xhttp
-              - github.com/forkcloser/go-upnp
               - github.com/mycophonic/primordium
               - go.yaml.in/yaml/v4
           # A plugin has no file of its own and reads none: what it keeps, it
