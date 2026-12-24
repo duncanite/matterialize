@@ -11,7 +11,7 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp"
 )
 
 // SSDP is the daemon's part in SSDP, a plugin.SSDP: one ssdp.Browser,

@@ -32,7 +32,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/forkcloser/go-upnp/ssdp"
+	"go.farcloser.world/upnp/ssdp"
 	"go.farcloser.world/xhttp"
 
 	"github.com/duncanite/go-matter"
