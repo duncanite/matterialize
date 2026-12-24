@@ -4,8 +4,8 @@ github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/duncanite/go-dyson v0.0.0-20261224074112-a0c4d5398bf2 h1:Y9NPJYWv+gvJip3yZq0r/ZdeCzwRjY3y5FMK5Sz3a9k=
 github.com/duncanite/go-dyson v0.0.0-20261224074112-a0c4d5398bf2/go.mod h1:/Wi9/4vVqPQIuQyNZKS0JjzyHvuBRgt2Rw1ISxI1Lxg=
-github.com/duncanite/go-lutron v0.0.0-20261224050459-70936bd78a70 h1:UfnVT7QX0oHlynl1J2tzuNcpohlZ857TmZFAslavZ9Q=
-github.com/duncanite/go-lutron v0.0.0-20261224050459-70936bd78a70/go.mod h1:cK/TF1SsB/WRBopIL8O3Bhvu8KikDXDNShNGfsFfMqw=
+github.com/duncanite/go-lutron v0.0.0-20261224094648-fb34bd25651d h1:/wFldSfrgOSAE8nESJdQAu3jk3VO2Rh1cLc847n6Fwg=
+github.com/duncanite/go-lutron v0.0.0-20261224094648-fb34bd25651d/go.mod h1:47JNL47ZPQVfxKxWPqRnusk+5TW/ngC8nWOwxeZRoLY=
 github.com/duncanite/go-matter v0.0.0-20261224050140-3b699650e57a h1:YDDGY7JK2HJbLYAqwiFuvqlX6FLduvWbbIPO3a8WDmE=
 github.com/duncanite/go-matter v0.0.0-20261224050140-3b699650e57a/go.mod h1:iKL9hnRUhOcEkzsIg9tFoLVMmemwzAe1p/bsLyp9aCg=
 github.com/duncanite/go-wemo v0.2.1-0.20261224031351-743ded96bd3e h1:kl3Ceh+omxo1/WlOotrq2/HWNGLu15dlIbRRO2xm8u8=
@@ -36,8 +36,8 @@ github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsRe
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
 github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
-github.com/mycophonic/primordium v0.15.2-0.20261224041914-3cf07da172d4 h1:5urXRREgwxO/37UlcjY86FFJENgQm0yN/dRicrmOSps=
-github.com/mycophonic/primordium v0.15.2-0.20261224041914-3cf07da172d4/go.mod h1:+Lj9WKZEc1Kxv1IixSoVZ2wZfdJVrgO3WCJASjHcbyE=
+github.com/mycophonic/primordium v0.15.2-0.20261224085428-94bf6422c04e h1:mhv/RDxTe5ZSmRSmAi/qjjylX88ynBR822YDsxVgNQw=
+github.com/mycophonic/primordium v0.15.2-0.20261224085428-94bf6422c04e/go.mod h1:lfleK3x+qkY7dEfFkVoEMX05FOzuB8zcYPcj82GQkcs=
 github.com/ncruces/go-strftime v1.2.0 h1:YoXY6lZj7fKOGvyMS1pMFKFURdu6wXvnx5LYjyqTScQ=
 github.com/ncruces/go-strftime v1.2.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/pingcap/errors v0.11.4 h1:lFuQV/oaUMGcD2tqt+01ROSmJs75VG1ToEOkZIZ4nE4=
