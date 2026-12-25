@@ -3,11 +3,11 @@ module github.com/duncanite/matterialize
 go 1.27.4
 
 require (
-	github.com/duncanite/go-dyson v0.0.0-20261225002059-b73355cb8ccc
+	github.com/duncanite/go-dyson v0.0.0-20261225051927-2d1dfb6c0194
 	github.com/duncanite/go-lutron v0.0.0-20261225014628-d41effac3cda
 	github.com/duncanite/go-matter v0.0.0-20261224192807-6168e3a63d3d
 	github.com/duncanite/go-wemo v0.2.1-0.20261225032417-6abbf016fc45
-	github.com/mycophonic/primordium v0.15.2-0.20261224215525-dd0deb7074dd
+	github.com/mycophonic/primordium v0.15.2-0.20261225045452-240f514ab9c7
 	go.farcloser.world/filesystem v0.1.0
 	go.farcloser.world/mdns v0.1.0
 	go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc
@@ -28,7 +28,7 @@ require (
 	github.com/ncruces/go-strftime v1.2.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	go.farcloser.world/blake3/v2 v2.0.0-rc.6 // indirect
-	go.farcloser.world/integrity v0.0.0-20261224034955-cfd728c73e9e // indirect
+	go.farcloser.world/integrity v1.0.0-rc.1 // indirect
 	go.farcloser.world/xos v1.0.0-rc.2 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
