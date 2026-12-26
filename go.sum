@@ -8,8 +8,8 @@ github.com/duncanite/go-lutron v0.0.0-20261226045053-dbd5bfbb7a58 h1:QdrnmSSD1YC
 github.com/duncanite/go-lutron v0.0.0-20261226045053-dbd5bfbb7a58/go.mod h1:mW2+ET96g/87Iq+OQeHKDSHSg/NEesxUsEeRaLUNayo=
 github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c h1:09rGCWOSVH5AkwtTLFPyyqunAXnzqThBgOIvaZDTD2g=
 github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c/go.mod h1:QVa+rqnvDzAXIJSU20dIOKSKbKLQuAAfUmR3tGa19R4=
-github.com/duncanite/go-wemo v0.2.1-0.20261226025548-126a23b641c9 h1:Bt8oBNgJpgOxjvCdlGKaKUVTYwu5ub+Z82JNA+SVQ94=
-github.com/duncanite/go-wemo v0.2.1-0.20261226025548-126a23b641c9/go.mod h1:X4JBX2BM+bukuFjPFs39hU1GtOxFKzHwiwtonG9wCHM=
+github.com/duncanite/go-wemo v0.2.1-0.20261226073517-9361267748af h1:ck2qC4H8f5WVyeGNHB75i1p8V5fgwCHSD+DEeJGR3IY=
+github.com/duncanite/go-wemo v0.2.1-0.20261226073517-9361267748af/go.mod h1:PQ9D16nMbq+ESPhGIfttR8C5FBtgZa4tf16kwOskKzg=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/eclipse/paho.mqtt.golang v1.5.2 h1:4pcXsR3nR9gJuHCpBC8UF6rTehpIoHrYRm+hGOCq7ZM=
@@ -56,8 +56,8 @@ go.farcloser.world/integrity v1.0.0-rc.1 h1:h0e52GJlCPEDMbfkUSLtSSxRxzuncR2UMxHr
 go.farcloser.world/integrity v1.0.0-rc.1/go.mod h1:hwY1PRCdATliXg5VZcOhWAGMKYuhLF/EReWL4K0FTuE=
 go.farcloser.world/mdns v0.1.0 h1:WGzPjVlEs1u6SOdJD86OeINtVUWrDcRbvWG2Km9ejXU=
 go.farcloser.world/mdns v0.1.0/go.mod h1:GVK2Ld3MBO+WJQb43UySB3lmqqVqm5C00Pfn2UnfX9A=
-go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc h1:hJPJ0dTTrus5+bYYOO2RreRYwePrqfRwyjHR+aAn4p8=
-go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc/go.mod h1:sriFUJ9/xSiwqoQaNe6JyXHrAC9JkAiypXOo9kOq9l0=
+go.farcloser.world/upnp v0.0.0-20261226042339-a5ee8867585b h1:JDnxr9E44OeevN01XAYNfMTywVyoxQZQOBttoR5yIxA=
+go.farcloser.world/upnp v0.0.0-20261226042339-a5ee8867585b/go.mod h1:sriFUJ9/xSiwqoQaNe6JyXHrAC9JkAiypXOo9kOq9l0=
 go.farcloser.world/xhttp v0.1.0 h1:qEFRFbk/RVsUBxi0oXsLgl8DazWQH0wdnuF8LWjQdRE=
 go.farcloser.world/xhttp v0.1.0/go.mod h1:b0IIgQsL8bq0nyHIsTdBggt1Zfie4cf700XwB2/lcDk=
 go.farcloser.world/xos v1.0.0-rc.3 h1:NnmWNPAs9+GB1fhTDlJ9JbMMoBW85e708jz0rRKmi7E=

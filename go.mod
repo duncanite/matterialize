@@ -6,11 +6,11 @@ require (
 	github.com/duncanite/go-dyson v0.0.0-20261226053327-561dca0f9ee1
 	github.com/duncanite/go-lutron v0.0.0-20261226045053-dbd5bfbb7a58
 	github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c
-	github.com/duncanite/go-wemo v0.2.1-0.20261226025548-126a23b641c9
+	github.com/duncanite/go-wemo v0.2.1-0.20261226073517-9361267748af
 	github.com/mycophonic/primordium v0.15.2-0.20261226044307-ced5ad3fae8a
 	go.farcloser.world/filesystem v0.2.0
 	go.farcloser.world/mdns v0.1.0
-	go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc
+	go.farcloser.world/upnp v0.0.0-20261226042339-a5ee8867585b
 	go.farcloser.world/xhttp v0.1.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
