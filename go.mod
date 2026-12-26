@@ -6,8 +6,8 @@ require (
 	github.com/duncanite/go-dyson v0.0.0-20261225123301-cde8198ba49a
 	github.com/duncanite/go-lutron v0.0.0-20261225155358-fd7ff561169c
 	github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c
-	github.com/duncanite/go-wemo v0.2.1-0.20261225061504-d179b6d66d84
-	github.com/mycophonic/primordium v0.15.2-0.20261225155350-b32deed99ca6
+	github.com/duncanite/go-wemo v0.2.1-0.20261226025548-126a23b641c9
+	github.com/mycophonic/primordium v0.15.2-0.20261226022006-8ae5c5801783
 	go.farcloser.world/filesystem v0.2.0
 	go.farcloser.world/mdns v0.1.0
 	go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc
