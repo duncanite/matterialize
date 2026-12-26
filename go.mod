@@ -8,7 +8,7 @@ require (
 	github.com/duncanite/go-matter v0.0.0-20261224192807-6168e3a63d3d
 	github.com/duncanite/go-wemo v0.2.1-0.20261225061504-d179b6d66d84
 	github.com/mycophonic/primordium v0.15.2-0.20261225155350-b32deed99ca6
-	go.farcloser.world/filesystem v0.1.0
+	go.farcloser.world/filesystem v0.2.0
 	go.farcloser.world/mdns v0.1.0
 	go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc
 	go.farcloser.world/xhttp v0.1.0
