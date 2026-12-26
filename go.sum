@@ -6,8 +6,8 @@ github.com/duncanite/go-dyson v0.0.0-20261225123301-cde8198ba49a h1:Q6hZU/u56Iem
 github.com/duncanite/go-dyson v0.0.0-20261225123301-cde8198ba49a/go.mod h1:PiAEpHDU1OtqRp9Pmbg4x/V2n9fWHXR01epqtI1Peic=
 github.com/duncanite/go-lutron v0.0.0-20261225155358-fd7ff561169c h1:ajjLbvBtMwX0VIaGKAx/1CARLXAKG8v9KDCDlzCZBro=
 github.com/duncanite/go-lutron v0.0.0-20261225155358-fd7ff561169c/go.mod h1:ad9L/NOcaJx6V8r4YXiAdKqYNN5ad4wV2k9xROBWJR4=
-github.com/duncanite/go-matter v0.0.0-20261224192807-6168e3a63d3d h1:uwIFRDnefmjaVo1WpgIbpVFd2BcesrehZ4uI1AwNoI0=
-github.com/duncanite/go-matter v0.0.0-20261224192807-6168e3a63d3d/go.mod h1:5z0ojsa3Kt92NJYXLZH1ZsdE3FPa1xeadI83vQ/IZJc=
+github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c h1:09rGCWOSVH5AkwtTLFPyyqunAXnzqThBgOIvaZDTD2g=
+github.com/duncanite/go-matter v0.0.0-20261226011815-e460216d407c/go.mod h1:QVa+rqnvDzAXIJSU20dIOKSKbKLQuAAfUmR3tGa19R4=
 github.com/duncanite/go-wemo v0.2.1-0.20261225061504-d179b6d66d84 h1:n52BRA5h6SFanwQDtrY94mYFvzGLESUZoaMqoXXqlW4=
 github.com/duncanite/go-wemo v0.2.1-0.20261225061504-d179b6d66d84/go.mod h1:/V5ZUYl8eQpb83XvxbbzKZalCei7d1Kae7jF1Ix/Ago=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
@@ -50,8 +50,8 @@ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
 go.farcloser.world/blake3/v2 v2.0.0-rc.6 h1:jAEGcMSq0jhtgEcLbWYptlzm/4yD02tsFKTTVjenXeM=
 go.farcloser.world/blake3/v2 v2.0.0-rc.6/go.mod h1:2vtrGI/Dns7OKvS817kn7ZEwUbHVpnTE0zDNGRyZtKU=
-go.farcloser.world/filesystem v0.1.0 h1:ZoG7Z6DYrd+8Mgcyrtet/7JT19x1511sgwJUnJ4DpLI=
-go.farcloser.world/filesystem v0.1.0/go.mod h1:15rVO8DumlyxFZ/Ui+QPokvfZYmRcFiI+zNyX6pvWwU=
+go.farcloser.world/filesystem v0.2.0 h1:c2fr+uOnbPn/F7VX/3KqY3oA02dSn7ji6Wo0BUZWISg=
+go.farcloser.world/filesystem v0.2.0/go.mod h1:15rVO8DumlyxFZ/Ui+QPokvfZYmRcFiI+zNyX6pvWwU=
 go.farcloser.world/integrity v1.0.0-rc.1 h1:h0e52GJlCPEDMbfkUSLtSSxRxzuncR2UMxHroTGqmzc=
 go.farcloser.world/integrity v1.0.0-rc.1/go.mod h1:hwY1PRCdATliXg5VZcOhWAGMKYuhLF/EReWL4K0FTuE=
 go.farcloser.world/mdns v0.1.0 h1:WGzPjVlEs1u6SOdJD86OeINtVUWrDcRbvWG2Km9ejXU=
@@ -60,8 +60,8 @@ go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc h1:hJPJ0dTTrus5+bYYOO
 go.farcloser.world/upnp v0.0.0-20261224175142-aab7142a08cc/go.mod h1:sriFUJ9/xSiwqoQaNe6JyXHrAC9JkAiypXOo9kOq9l0=
 go.farcloser.world/xhttp v0.1.0 h1:qEFRFbk/RVsUBxi0oXsLgl8DazWQH0wdnuF8LWjQdRE=
 go.farcloser.world/xhttp v0.1.0/go.mod h1:b0IIgQsL8bq0nyHIsTdBggt1Zfie4cf700XwB2/lcDk=
-go.farcloser.world/xos v1.0.0-rc.2 h1:T7Aa15RDY/Xvq/EtShlsNXtr/8AuDCV4WvRSBJVvyMM=
-go.farcloser.world/xos v1.0.0-rc.2/go.mod h1:CH9tTFShDzeq7K91bYqsfW48+ntwInBbFcEJuBPWyBI=
+go.farcloser.world/xos v1.0.0-rc.3 h1:NnmWNPAs9+GB1fhTDlJ9JbMMoBW85e708jz0rRKmi7E=
+go.farcloser.world/xos v1.0.0-rc.3/go.mod h1:CH9tTFShDzeq7K91bYqsfW48+ntwInBbFcEJuBPWyBI=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v4 v4.0.0 h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=
