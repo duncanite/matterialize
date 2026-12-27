@@ -4,14 +4,14 @@ go 1.27.4
 
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261226222033-e0d6d96f866e
-	github.com/duncanite/go-lutron v0.0.0-20261226192755-bca035b4a557
+	github.com/duncanite/go-lutron v0.0.0-20261227210914-faae220ac7c0
 	github.com/duncanite/go-matter v0.0.0-20261226210019-cd8b5239f55a
 	github.com/duncanite/go-wemo v0.2.1-0.20261226185235-2af9e6227779
-	github.com/mycophonic/primordium v0.15.2-0.20261226183617-a7531475055f
+	github.com/mycophonic/primordium v0.15.2-0.20261227064438-bbbb1746b62d
 	go.farcloser.world/filesystem v0.2.0
 	go.farcloser.world/mdns v0.1.0
 	go.farcloser.world/upnp v0.0.0-20261226180644-b04f5ed5e585
-	go.farcloser.world/xhttp v0.1.0
+	go.farcloser.world/xhttp v0.2.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
 
