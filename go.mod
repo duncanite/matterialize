@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/duncanite/go-dyson v0.0.0-20261228024417-d21634bab24b
-	github.com/duncanite/go-lutron v0.0.0-20261227210914-faae220ac7c0
+	github.com/duncanite/go-lutron v0.0.0-20261228031446-fccd5e107519
 	github.com/duncanite/go-matter v0.0.0-20261227221404-0f208c622405
 	github.com/duncanite/go-wemo v0.2.1-0.20261227205146-de22dde14120
 	github.com/mycophonic/primordium v0.15.2-0.20261227213340-79f4600067f9
