@@ -60,12 +60,8 @@ func TestAConfigurationIsRead(t *testing.T) {
 		Host string `yaml:"host"`
 	}
 
-	if err = config.Settings(
-		&node,
-	)(
-		&narrow,
-	); !errors.Is(err, config.ErrInvalid) ||
-		!strings.Contains(err.Error(), "rooms") {
+	err = config.Settings(&node)(&narrow)
+	if err == nil || !errors.Is(err, config.ErrInvalid) || !strings.Contains(err.Error(), "rooms") {
 		t.Errorf("settings with a key the plugin does not know: %v", err)
 	}
 
