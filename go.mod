@@ -10,7 +10,7 @@ require (
 	github.com/mycophonic/primordium v0.15.2-0.20261229103352-0a59aee6390c
 	go.farcloser.world/filesystem v0.2.0
 	go.farcloser.world/mdns v0.1.0
-	go.farcloser.world/upnp v0.0.0-20261226180644-b04f5ed5e585
+	go.farcloser.world/upnp v0.0.0-20261229100043-cc00194b308a
 	go.farcloser.world/xhttp v0.2.0
 	go.yaml.in/yaml/v4 v4.0.0
 )
