@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/duncanite/go-dyson v0.0.0-20270102023609-168849ea53f4
 	github.com/duncanite/go-lutron v0.0.0-20270101231826-4f36660801e9
-	github.com/duncanite/go-matter v0.0.0-20270101222350-c76926d91836
+	github.com/duncanite/go-matter v0.0.0-20270102014415-09edbf83d464
 	github.com/duncanite/go-wemo v0.2.1-0.20270101230815-8f0981a48e22
 	github.com/mycophonic/primordium v0.15.2-0.20270101222151-c7e64c2ea779
 	go.farcloser.world/filesystem v0.2.0
@@ -29,7 +29,7 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	go.farcloser.world/blake3/v2 v2.0.0-rc.6 // indirect
 	go.farcloser.world/integrity v1.0.0-rc.1 // indirect
-	go.farcloser.world/xos v1.0.0-rc.3 // indirect
+	go.farcloser.world/xos v1.0.0-rc.4 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
