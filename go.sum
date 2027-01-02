@@ -34,8 +34,8 @@ github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsRe
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
 github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
-github.com/mycophonic/primordium v0.15.2-0.20270101222151-c7e64c2ea779 h1:Od+jIhnaXFBI5DfbTjicPXOfyYS1r55XRYsBH3kcVXw=
-github.com/mycophonic/primordium v0.15.2-0.20270101222151-c7e64c2ea779/go.mod h1:rqdnDHedYhdziiwJrtPkyUGRLO44V7zQtdQLLOFHJZo=
+github.com/mycophonic/primordium v0.15.2-0.20270102035913-d7b28f7c65d1 h1:4xh+r4h2hPUFSl9hX2qXKt/QeCH14vAGRkwVErBJYT4=
+github.com/mycophonic/primordium v0.15.2-0.20270102035913-d7b28f7c65d1/go.mod h1:muiIjFTkBcHkpD0HQCi7/njnKneRmli+D//WOPC3cLw=
 github.com/ncruces/go-strftime v1.2.0 h1:YoXY6lZj7fKOGvyMS1pMFKFURdu6wXvnx5LYjyqTScQ=
 github.com/ncruces/go-strftime v1.2.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/pingcap/errors v0.11.4 h1:lFuQV/oaUMGcD2tqt+01ROSmJs75VG1ToEOkZIZ4nE4=
@@ -60,8 +60,8 @@ go.farcloser.world/upnp v0.0.0-20261229100043-cc00194b308a h1:JO9lvnXftDbXgFmwnf
 go.farcloser.world/upnp v0.0.0-20261229100043-cc00194b308a/go.mod h1:sriFUJ9/xSiwqoQaNe6JyXHrAC9JkAiypXOo9kOq9l0=
 go.farcloser.world/xhttp v0.2.0 h1:jAxsEmiogoWNPSTs2OoUubn9xmD/WgervovGpHTmZ2s=
 go.farcloser.world/xhttp v0.2.0/go.mod h1:b0IIgQsL8bq0nyHIsTdBggt1Zfie4cf700XwB2/lcDk=
-go.farcloser.world/xos v1.0.0-rc.3 h1:NnmWNPAs9+GB1fhTDlJ9JbMMoBW85e708jz0rRKmi7E=
-go.farcloser.world/xos v1.0.0-rc.3/go.mod h1:CH9tTFShDzeq7K91bYqsfW48+ntwInBbFcEJuBPWyBI=
+go.farcloser.world/xos v1.0.0-rc.4 h1:KY2d3rwn4eb2XVmxMsAx9LpUcDVSoT9MrmjcncjV+w4=
+go.farcloser.world/xos v1.0.0-rc.4/go.mod h1:CH9tTFShDzeq7K91bYqsfW48+ntwInBbFcEJuBPWyBI=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v4 v4.0.0 h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=
